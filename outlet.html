@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/swiper.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="header-mobile">
+    <div class="header-mobile__bg"></div>
+    <div class="header-mobile__ino">
+      <h2 class="header-mobile__title">Карта лояльности <span class="header-mobile__toto">/+5%</span></h2>
+    </div>
+    <div class="header-mobile__inner">
+      <div class="header-mobile__top">
+        <a class="header__logo sec" href="/">
+          <img src="img/logo.svg" width="36" height="37" alt="Терра-Фрост">
+        </a>
+        <div class="header-mobile__gomove" onclick="document.querySelector('.header-mobile__back').click()"><img
+            src="img/icons/header-mobile-back.svg" width="56" height="56" alt="Назад"></div>
+        <div class="header-mobile__close">
+          <img src="img/icons/menu-close.svg" width="44" height="44" alt="Закрыть меню">
+        </div>
+      </div>
+      <nav class="header-mobile__nav">
+        <div class="header__point">
+          <a class="header__link" href="#">Шопинг</a>
+          <img class="header__dropdown" src="img/icons/header-mobile-arrow.svg" width="32" height="32"
+            alt="Раскрыть список">
+          <div class="header__sublist">
+            <a class="header__sublink" href="#">Статьи</a>
+            <a class="header__sublink" href="#">Статьи</a>
+          </div>
+        </div>
+        <div class="header__point"><a class="header__link" href="#">Еда</a></div>
+        <div class="header__point"><a class="header__link" href="#">Досуг и развлечения</a></div>
+        <div class="header__point"><a class="header__link" href="#">Об аутлете</a></div>
+        <div class="header__point"><a class="header__link" href="#">Публикации</a></div>
+      </nav>
+      <div class="header-mobile__bottom">
+        <div class="header-mobile__con">Контакты</div>
+        <div class="header-mobile__socials">
+          <a class="header-mobile__social" href="#">vk</a>
+          <a class="header-mobile__social" href="#">tg</a>
+        </div>
+      </div>
+      <div class="header-mobile__aside">
+        <h2 class="header-mobile__caption">Услуги</h2>
+        <div class="header-mobile__list">
+          <a class="header-mobile__url" href="#"></a>
+        </div>
+        <a class="header-mobile__back" href="#"><img src="img/icons/header-mobile-back.svg" width="56" height="56"
+            alt="Назад"></a>
+      </div>
+    </div>
+  </div>
+  <header class="header second">
+    <div class="container">
+      <div class="header__block">
+        <div class="header__left">
+          <button class="header__search">
+            <img src="img/icons/header-search.svg" width="46" height="40" alt="Поиск">
+          </button>
+          <div class="header__time">10:00-22:00</div>
+        </div>
+        <a class="header__logo" href="/">
+          <img src="img/logo.svg" width="56" height="58" alt="Логотип">
+        </a>
+        <div class="header__right">
+          <a class="header__how" href="#">как добраться?</a>
+          <button class="header__menu">
+            <img src="img/icons/header-menu.svg" width="40" height="40" alt="Открыть меню">
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="alet">
+    <div class="alet__global">
+      <div class="alet__left">
+        <div class="swiper alet__slider">
+          <div class="swiper-wrapper">
+            <div class="alet__slide swiper-slide">
+              <img class="alet__image" src="img/alet-image-1.webp" width="720" height="488" loading="lazy"
+                alt="Картинка">
+            </div>
+            <div class="alet__slide swiper-slide">
+              <img class="alet__image" src="img/alet-image-1.webp" width="720" height="488" loading="lazy"
+                alt="Картинка">
+            </div>
+          </div>
+          <div class="alet__arrows">
+            <button class="alet__arrow prev">
+              <img src="img/icons/alet-arrow-left.svg" width="48" height="48" alt="Предыдущий">
+            </button>
+            <button class="alet__arrow next">
+              <img src="img/icons/alet-arrow-right.svg" width="48" height="48" alt="Следующий">
+            </button>
+          </div>
+          <div class="second-pagination swiper-pagination"></div>
+        </div>
+      </div>
+      <div class="alet__right">
+        <div class="alet__main">
+          <p class="alet__time">/10:00—22:00/</p>
+          <h1 class="alet__title">Об аутлете</h1>
+          <p class="alet__text">Novaya Riga Outlet Village — это пространство под открытым небом для максимально
+            комфортного шопинга и отдыха, где нет большого скопления людей и суеты. Здесь можно прогуляться по
+            просторным «зеленым» улочкам, насладиться хорошей погодой, зайти за антистресс-терапией!</p>
+          <div class="alet__align">
+            <a class="alet__link" href="#">
+              виртуальный тур
+              <img src="img/icons/faq-arrow-black.svg" width="20" height="20" alt="Перейти">
+            </a>
+          </div>
+        </div>
+        <div class="alet__overflow">
+          <div class="alet__tabs">
+            <a class="alet__tab active" href="#">Об аутлете</a>
+            <a class="alet__tab" href="#">Как добраться</a>
+            <a class="alet__tab" href="#">Сервисы и досуг</a>
+            <a class="alet__tab" href="#">Контакты</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="run-row second">
+    <div class="run-row__block run-row__marquee">
+      <!-- Дублируем содержимое, чтобы обеспечить бесконечный эффект -->
+      <div class="run-row__content">
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+        <!-- Повтор содержимого для бесконечности -->
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+      </div>
+    </div>
+  </div>
+  <section class="how">
+    <div class="container">
+      <div class="how__top">
+        <h2 class="how__title">как добраться?</h2>
+        <p class="how__text">8 км от МКАД по Киевскому шоссе. Дорога от МКАД на автомобиле занимает около 10 минут.
+          Общественным транспортом – среднее время в пути занимает 20 минут.</p>
+      </div>
+    </div>
+    <div class="how__bg">
+      <div class="container">
+        <div class="how__main">
+          <div class="how__circle"></div>
+          <div class="how__block">
+            <h3 class="how__caption">Novaya Riga Outlet Village</h3>
+            <p class="how__address">Дер. Покровское, ул. Центральная, д. 33, г.о. Истра, Моск. обл.</p>
+            <a class="how__link" href="#">
+              построить маршрут
+              <img src="img/icons/faq-arrow-green.svg" width="20" height="20" alt="Перейти">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="trans">
+    <div class="container">
+      <div class="trans__top">
+        <h2 class="trans__title">/общественный транспорт/</h2>
+        <div class="main-top__arrows">
+          <button class="main-top__button prev">
+            <img src="img/icons/main-arrow-left.svg" width="48" height="48" alt="Предыдущий">
+          </button>
+          <button class="main-top__button next">
+            <img src="img/icons/main-arrow-right.svg" width="48" height="48" alt="Предыдущий">
+          </button>
+        </div>
+      </div>
+      <div class="swiper trans__slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide trans__slide">
+            <h3 class="trans__from">От метро Строгино</h3>
+            <p class="trans__to">До остановки «Фабрика»</p>
+            <div class="trans__pills">
+              <div class="trans__pill">
+                <div class="trans__label">
+                  <img src="img/icons/trans-icon.svg" width="24" height="24" alt="Иконка">
+                  Автобусы
+                </div>
+                <div class="trans__numbers">
+                  <div class="trans__number">878</div>
+                  <div class="trans__number">272</div>
+                  <div class="trans__number">911</div>
+                  <div class="trans__number">911к</div>
+                </div>
+              </div>
+              <div class="trans__pill">
+                <div class="trans__label">
+                  Маршрутка
+                </div>
+                <div class="trans__numbers">
+                  <div class="trans__number">309</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide trans__slide">
+            <h3 class="trans__from">От остановки «Фабрика»</h3>
+            <p class="trans__to">До остановки «Институт Полиомиелита»</p>
+            <div class="trans__pills">
+              <div class="trans__pill">
+                <div class="trans__label">
+                  <img src="img/icons/trans-icon.svg" width="24" height="24" alt="Иконка">
+                  Автобусы
+                </div>
+                <div class="trans__numbers">
+                  <div class="trans__number">304</div>
+                  <div class="trans__number">1002</div>
+                </div>
+              </div>
+              <div class="trans__pill">
+                <div class="trans__label">
+                  Маршрутка
+                </div>
+                <div class="trans__numbers">
+                  <div class="trans__number">309</div>
+                  <div class="trans__number">304к</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide trans__slide">
+            <h3 class="trans__from">
+              Шатл от м. Саларьево
+              <img src="img/icons/trans-icon.svg" width="24" height="24" alt="Иконка">
+            </h3>
+            <p class="trans__to">Бесплатный брендированный шатл со стороны Выхода №3</p>
+            <div class="trans__tabs">
+              <div class="trans__tab">11:00</div>
+              <div class="trans__tab active">13:00</div>
+              <div class="trans__tab">15:00</div>
+              <div class="trans__tab">17:00</div>
+              <div class="trans__tab">19:00</div>
+            </div>
+            <a class="trans__build" href="#">
+              точка на карте
+              <img src="img/icons/faq-arrow-green.svg" width="20" height="20" alt="Перейти">
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="carsh">
+        <div class="carsh__top">
+          <h3 class="carsh__title">Каршеринг</h3>
+          <img src="img/icons/carsh-icon.svg" width="24" height="24" alt="Иконка">
+        </div>
+        <div class="carsh__block">
+          <a class="carsh__item" href="#">
+            <img src="img/carsh-1.svg" width="120" height="120" alt="Логотип">
+          </a>
+          <a class="carsh__item" href="#">
+            <img src="img/carsh-2.svg" width="120" height="120" alt="Логотип">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services">
+    <div class="container">
+      <h2 class="services__title">сервисы и досуг</h2>
+    </div>
+    <img class="services__image" src="img/services-image.webp" width="1440" height="380" loading="lazy" alt="Картинка">
+    <div class="container container--second">
+      <div class="services__block">
+        <div class="services__item">
+          <div class="services__cap">
+            <img class="services__icon" src="img/icons/services-1.svg" width="28" height="28" alt="Иконка">
+            <h3 class="services__caption">Бесплатная парковка</h3>
+          </div>
+          <p class="services__text">Безопасное пространство более, чем на 2 000 мест</p>
+        </div>
+        <div class="services__item">
+          <div class="services__cap">
+            <img class="services__icon" src="img/icons/services-2.svg" width="28" height="28" alt="Иконка">
+            <h3 class="services__caption">15 входов и выходов</h3>
+          </div>
+          <p class="services__text">Аутлет является безбарьерной средой</p>
+        </div>
+        <div class="services__item">
+          <div class="services__cap">
+            <img class="services__icon" src="img/icons/services-3.svg" width="28" height="28" alt="Иконка">
+            <h3 class="services__caption">Игровая площадка</h3>
+          </div>
+          <p class="services__text">Проведите время с детьми на игровой площадке Angry Birds Park,<br> а потом посетите
+            контактный зоопарк</p>
+          <a class="services__link" href="#">
+            весь досуг
+            <img src="img/icons/faq-arrow-green.svg" width="20" height="20" alt="Перейти">
+          </a>
+        </div>
+        <div class="services__item">
+          <div class="services__cap">
+            <img class="services__icon" src="img/icons/services-4.svg" width="28" height="28" alt="Иконка">
+            <h3 class="services__caption">Комната матери и ребенка</h3>
+          </div>
+          <p class="services__text">Для комфортного пребывания посетителей с детьми, на территории комплекса есть
+            комната матери и ребенка с оборудованным пеленальным столиком и всеми <span
+              class="services__hide">необходимыми условиями для удобства самых крошечных гостей Vnukovo Outlet Village и
+              их родителей.</span></p>
+          <a class="services__link black" href="#">
+            читать все
+            <img src="img/icons/faq-arrow-black.svg" width="20" height="20" alt="Перейти">
+          </a>
+        </div>
+      </div>
+      <div class="services__align">
+        <a class="services__more" href="#">показать еще</a>
+      </div>
+    </div>
+  </section>
+  <section class="contacts">
+    <div class="contacts__global">
+      <div class="contacts__left">
+        <div class="contacts__map">
+          <div class="contacts__inner">
+            <button class="contacts__back">
+              <svg width="29" height="20" viewBox="0 0 29 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10.8684 0.913411L1.82669 9.95508M1.82669 9.95508L10.8684 18.9967M1.82669 9.95508L28.9517 9.95508"
+                  stroke="#0C1213" stroke-width="2.58333" />
+              </svg>
+            </button>
+            <div class="contacts__info">
+              <p class="contacts__sec">отдел информации</p>
+              <p class="contacts__data">+7 495 280 77 30 / <span class="contacts__light">10:00—22:00</span></p>
+              <a class="contacts__go" href="#">
+                точка на карте
+                <img src="img/icons/faq-arrow-black.svg" width="20" height="20" alt="Перейти">
+              </a>
+            </div>
+          </div>
+        </div>
+        <img class="contacts__first-image" src="img/contacts-1.webp" width="721" height="621" loading="lazy"
+          alt="Картинка">
+        <img class="contacts__second-image" src="img/contacts-2.webp" width="721" height="621" loading="lazy"
+          alt="Картинка">
+      </div>
+      <div class="contacts__right">
+        <div class="contacts__first">
+          <div class="contacts__tabs">
+            <a class="contacts__tab active" href="#">Покупателям</a>
+            <a class="contacts__tab" href="#">Партнерам</a>
+          </div>
+          <div class="contacts__contents">
+            <div class="contacts__content first">
+              <h2 class="contacts__title">наши контакты</h2>
+              <div class="contacts__middle">
+                <a class="contacts__phone" href="tel:+74952807730">+7 495 280 77 30</a>
+                <span class="contacts__separator">/</span>
+                <a class="contacts__mail" href="mailto:info@newriga-outlet.com">info@newriga-outlet.com</a>
+                <span class="contacts__separator">/</span>
+                <span class="contacts__date">10:00—22:00</span>
+              </div>
+              <div class="contacts__socials">
+                <a class="contacts__social" href="#" target="_blank">vk</a>
+                <a class="contacts__social" href="#" target="_blank">tg</a>
+              </div>
+            </div>
+            <div class="contacts__content second">
+              <div class="contacts__wrapper">
+                <div class="contacts__capsule">
+                  <div class="contacts__top">
+                    <h3 class="contacts__lef">Аренда</h3>
+                    <div class="contacts__name">Анна Юнатанова</div>
+                  </div>
+                  <div class="contacts__bottom">
+                    <a class="contacts__email"
+                      href="mailto:ayunatanova@newriga-outlet.com">ayunatanova@newriga-outlet.com</a>
+                    <a class="contacts__pho" href="tel:+74952807730">+7 495 280 77 30</a>
+                  </div>
+                </div>
+                <div class="contacts__capsule">
+                  <div class="contacts__top">
+                    <h3 class="contacts__lef">Маркетинг</h3>
+                    <a class="contacts__lik" href="#">
+                      для бизнеса
+                      <img src="img/icons/faq-arrow-green.svg" width="20" height="20" alt="Перейти">
+                    </a>
+                  </div>
+                  <div class="contacts__bottom">
+                    <a class="contacts__email"
+                      href="mailto:marketing@newriga-outlet.com">marketing@newriga-outlet.com</a>
+                    <a class="contacts__pho" href="tel:+74952807730">+7 495 280 77 30</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contacts_aig">
+                <a class="contacts__open" href="#">хочу сотрудничать</a>
+              </div>
+            </div>
+            <div class="contacts__content third">
+              <h3 class="contacts__cappo">Оставить заявку</h3>
+              <form action="/" class="contacts__form">
+                <div class="contacts__ledo">
+                  <input class="contacts__input" type="text" placeholder="Имя и фамилия">
+                  <input class="contacts__input" type="text" placeholder="Юр. лицо">
+                  <input class="contacts__input" type="text" placeholder="Почта">
+                  <div class="dropdown" id="storeDropdown">
+                    <button class="dropdown__button" id="storeButton" type="button">
+                      <span class="dropdown__text">Форма сотрудничества</span>
+                      <div class="dropdown__arrow" id="storeArrow"></div>
+                    </button>
+                    <div class="dropdown__menu" id="storeMenu">
+                      <div class="dropdown__item dropdown__item--active" data-value="">Форма сотрудничества</div>
+                      <div class="dropdown__item" data-value="zara">По брендам</div>
+                    </div>
+                  </div>
+                </div>
+                <button class="contacts__submit">отправить</button>
+              </form>
+              <p class="contacts__notice">*настоящим даю согласие на обработку своих персональных данных
+                и&nbsp;подтвеождаю. что ознакомлен с условиями согласия на обработкиНастоящим даю согласие на обработку
+                своих персональных данных и подтверждаю, что ознакомлен с условиями Согласия на обработку персональных
+                данных и Политикой конфиденциальности</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="work">
+    <div class="container">
+      <div class="main-top">
+        <h2 class="main-top__title">работа у нас</h2>
+        <div class="main-top__arrows">
+          <button class="main-top__button prev">
+            <img src="img/icons/main-arrow-left.svg" width="48" height="48" alt="Предыдущий">
+          </button>
+          <button class="main-top__button next">
+            <img src="img/icons/main-arrow-right.svg" width="48" height="48" alt="Предыдущий">
+          </button>
+        </div>
+      </div>
+      <div class="work__slider swiper">
+        <div class="swiper-wrapper">
+          <a class="swiper-slide work__slide" href="#">
+            <span class="work__top">
+              Furla
+              <img class="work__icon" src="img/icons/work-arrow.svg" width="40" height="40" alt="Открыть">
+            </span>
+            <span class="work__bottom">Продавец–кассир</span>
+          </a>
+          <a class="swiper-slide work__slide" href="#">
+            <span class="work__top">
+              12 Storeez
+              <img class="work__icon" src="img/icons/work-arrow.svg" width="40" height="40" alt="Открыть">
+            </span>
+            <span class="work__bottom">Продавец–консультант</span>
+          </a>
+          <a class="swiper-slide work__slide" href="#">
+            <span class="work__top">
+              JNS
+              <img class="work__icon" src="img/icons/work-arrow.svg" width="40" height="40" alt="Открыть">
+            </span>
+            <span class="work__bottom">Продавец–кассир</span>
+          </a>
+        </div>
+        <div class="main-pagination swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="footer__item">
+        <h3 class="footer__card">карта<br> лояльности</h3>
+        <div class="footer__align">
+          <a class="footer__more" href="#">
+            подробнее
+            <img src="img/icons/main-arrow-right.svg" width="40" height="40" alt="Перейти">
+          </a>
+        </div>
+      </div>
+      <div class="footer__item">
+        <div class="footer__socials">
+          <a class="footer__social" href="#" target="_blank">vk</a>
+          <a class="footer__social" href="#" target="_blank">tg</a>
+        </div>
+        <p class="footer__address">Дер. Покровское, ул. Центральная, д. 33, г.о. Истра, Моск. обл.</p>
+        <div class="footer__center">
+          <a class="footer__phone" href="tel:+74952807737">+7 495 280 77 37</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">ООО «новая рига», info@newriga-outlet.com</p>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Политика обработки ПД</a>
+        <a class="footer__link" href="#">документы</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/swiper.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/swiper.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="header-mobile">
+    <div class="header-mobile__bg"></div>
+    <div class="header-mobile__ino">
+      <h2 class="header-mobile__title">Карта лояльности <span class="header-mobile__toto">/+5%</span></h2>
+    </div>
+    <div class="header-mobile__inner">
+      <div class="header-mobile__top">
+        <a class="header__logo sec" href="/">
+          <img src="img/logo.svg" width="36" height="37" alt="Терра-Фрост">
+        </a>
+        <div class="header-mobile__gomove" onclick="document.querySelector('.header-mobile__back').click()"><img src="img/icons/header-mobile-back.svg" width="56" height="56" alt="Назад"></div>
+        <div class="header-mobile__close">
+          <img src="img/icons/menu-close.svg" width="44" height="44" alt="Закрыть меню">
+        </div>
+      </div>
+      <nav class="header-mobile__nav">
+        <div class="header__point">
+          <a class="header__link" href="#">Шопинг</a>
+          <img class="header__dropdown" src="img/icons/header-mobile-arrow.svg" width="32" height="32" alt="Раскрыть список">
+          <div class="header__sublist">
+            <a class="header__sublink" href="#">Статьи</a>
+            <a class="header__sublink" href="#">Статьи</a>
+          </div>
+        </div>
+        <div class="header__point"><a class="header__link" href="#">Еда</a></div>
+        <div class="header__point"><a class="header__link" href="#">Досуг и развлечения</a></div>
+        <div class="header__point"><a class="header__link" href="#">Об аутлете</a></div>
+        <div class="header__point"><a class="header__link" href="#">Публикации</a></div>
+      </nav>
+      <div class="header-mobile__bottom">
+        <div class="header-mobile__con">Контакты</div>
+        <div class="header-mobile__socials">
+          <a class="header-mobile__social" href="#">vk</a>
+          <a class="header-mobile__social" href="#">tg</a>
+        </div>
+      </div>
+      <div class="header-mobile__aside">
+        <h2 class="header-mobile__caption">Услуги</h2>
+        <div class="header-mobile__list">
+          <a class="header-mobile__url" href="#"></a>
+        </div>
+          <a class="header-mobile__back" href="#"><img src="img/icons/header-mobile-back.svg" width="56" height="56" alt="Назад"></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-global">
+    <header class="header">
+      <div class="container">
+        <div class="header__block">
+          <div class="header__left">
+            <button class="header__search">
+              <img src="img/icons/header-search.svg" width="46" height="40" alt="Поиск">
+            </button>
+            <div class="header__time">10:00-22:00</div>
+          </div>
+          <a class="header__logo" href="/">
+            <img src="img/logo.svg" width="56" height="58" alt="Логотип">
+          </a>
+          <div class="header__right">
+            <a class="header__how" href="#">как добраться?</a>
+            <button class="header__menu">
+              <img src="img/icons/header-menu.svg" width="40" height="40" alt="Открыть меню">
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="intro">
+      <div class="intro__block">
+        <div class="intro__item intro__item--active" style="background-image: url(img/intro-1.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Baldinini</h2>
+                <span class="intro__text">Итальянский бренд, специализирующийся <br>
+                  на производстве обуви класса люкс <br>
+                  в производственном районе Рубиконе, <br>
+                  провинция Форли-Чезена, Италия.
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+        <div class="intro__item" style="background-image: url(img/intro-2.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Trussardi</h2>
+                <span class="intro__text">Итальянский дом моды, выпускающий одежду, аксессуары и парфюмерию класса
+                  «люкс».
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+        <div class="intro__item" style="background-image: url(img/intro-3.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Baldinini</h2>
+                <span class="intro__text">Итальянский бренд, специализирующийся <br>
+                  на производстве обуви класса люкс <br>
+                  в производственном районе Рубиконе, <br>
+                  провинция Форли-Чезена, Италия.
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+      </div>
+      <div class="swiper intro__slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide intro__slide" style="background-image: url(img/intro-1.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Baldinini <img class="intro__arrow mobile" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти"></h2>
+                <span class="intro__text">Итальянский бренд, специализирующийся <br>
+                  на производстве обуви класса люкс <br>
+                  в производственном районе Рубиконе, <br>
+                  провинция Форли-Чезена, Италия.
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+        <div class="swiper-slide intro__slide" style="background-image: url(img/intro-2.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Trussardi <img class="intro__arrow mobile" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти"></h2>
+                <span class="intro__text">Итальянский дом моды, выпускающий одежду, аксессуары и парфюмерию класса
+                  «люкс».
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+        <div class="swiper-slide intro__slide" style="background-image: url(img/intro-3.webp);">
+          <a class="intro__inner" href="#">
+            <span class="intro__main">
+              <span class="intro__wrapper">
+                <h2 class="intro__title">Baldinini <img class="intro__arrow mobile" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти"></h2>
+                <span class="intro__text">Итальянский бренд, специализирующийся <br>
+                  на производстве обуви класса люкс <br>
+                  в производственном районе Рубиконе, <br>
+                  провинция Форли-Чезена, Италия.
+                </span>
+              </span>
+              <img class="intro__arrow" src="img/icons/news-arrow.svg" width="48" height="48" alt="Перейти">
+            </span>
+          </a>
+        </div>
+        </div>
+        <div class="second-pagination swiper-pagination"></div>
+      </div>
+    </section>
+  </div>
+  <div class="run-row">
+    <div class="run-row__block run-row__marquee">
+      <!-- Дублируем содержимое, чтобы обеспечить бесконечный эффект -->
+      <div class="run-row__content">
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+        <!-- Повтор содержимого для бесконечности -->
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+        <div class="run-row__first">программа лояльности</div>
+        <div class="run-row__second">скидки до 70%</div>
+        <a class="run-row__third" href="#">регистрируйтесь</a>
+        <a class="run-row__fourth" href="#">узнать подробнее</a>
+      </div>
+    </div>
+  </div>
+  <section class="catlist">
+    <div class="container">
+      <div class="catlist__top">
+        <div class="catlist__fito">
+          <div class="filters">
+            <div class="filters__row">
+              <!-- Поиск по магазину или бренду -->
+              <div class="search">
+                <input type="text" class="search__input" placeholder="Поиск по магазину или бренду" id="searchInput">
+                <svg class="search__icon" width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19.4167 19.4167L14.0833 14.0833M8.75 16.75C4.33172 16.75 0.75 13.1683 0.75 8.75C0.75 4.33172 4.33172 0.75 8.75 0.75C13.1683 0.75 16.75 4.33172 16.75 8.75C16.75 13.1683 13.1683 16.75 8.75 16.75Z" stroke="#0C1213" stroke-width="1.5"/>
+                </svg>
+
+              </div>
+
+              <!-- По магазинам -->
+              <div class="dropdown" id="storeDropdown">
+                <button class="dropdown__button" id="storeButton">
+                  <span class="dropdown__text">По магазинам</span>
+                  <div class="dropdown__arrow" id="storeArrow"></div>
+                </button>
+                <div class="dropdown__menu" id="storeMenu">
+                  <div class="dropdown__item dropdown__item--active" data-value="">По магазинам</div>
+                  <div class="dropdown__item" data-value="zara">По брендам</div>
+                </div>
+              </div>
+
+              <!-- Категории -->
+              <div class="dropdown" id="categoryDropdown">
+                <button class="dropdown__button" id="categoryButton">
+                  <span class="dropdown__text">Категории</span>
+                  <div class="dropdown__arrow" id="categoryArrow"></div>
+                </button>
+                <div class="dropdown__menu" id="categoryMenu">
+                  <div class="dropdown__item dropdown__item--active" data-value="all">Все <span
+                      class="dropdown__count">(165)</span></div>
+                  <div class="dropdown__item" data-value="clothing">Одежда <span class="dropdown__count">(94)</span>
+                  </div>
+                  <div class="dropdown__item" data-value="shoes">Обувь <span class="dropdown__count">(43)</span></div>
+                  <div class="dropdown__item" data-value="bags">Сумки <span class="dropdown__count">(18)</span></div>
+                  <div class="dropdown__item" data-value="kids">Детям <span class="dropdown__count">(16)</span></div>
+                  <div class="dropdown__item" data-value="home">Для дома <span class="dropdown__count">(12)</span></div>
+                  <div class="dropdown__item" data-value="underwear">Белье <span class="dropdown__count">(9)</span>
+                  </div>
+                  <div class="dropdown__item" data-value="accessories">Украшения <span
+                      class="dropdown__count">(8)</span></div>
+                  <div class="dropdown__item" data-value="sport">Для спорта <span class="dropdown__count">(7)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="catlist__upt">Всего магазинов <span class="catlist__lio">(189)</span> </p>
+        </div>
+        <button class="catlist__open">
+          <img src="img/icons/filter-icon.svg" width="52" height="52" alt="Открыть фильтр">
+        </button>
+      </div>
+      <div class="catlist__global">
+        <div class="catlist__main">
+          <div class="catlist__capsule">
+            <p class="catlist__big">(<span class="catlist__fix">1</span>)</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>12 STOREEZ</span></a>
+              <a class="catlist__item" href="#"><span>2mood</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">A</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Aeronautica Militare</span></a>
+              <a class="catlist__item" href="#"><span>Albione</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>All Seasons Comfort</span></a>
+              <a class="catlist__item" href="#"><span>Altezza</span></a>
+              <a class="catlist__item" href="#"><span>Amazing Red</span><span
+                  class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Antonelli Firenze</span></a>
+              <a class="catlist__item" href="#"><span>Armani Exchange</span></a>
+              <a class="catlist__item" href="#"><span>Ash</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Askona</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">B</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Baldinini</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Beba Kids</span></a>
+              <a class="catlist__item" href="#"><span>Belle You</span></a>
+              <a class="catlist__item" href="#"><span>Bikkembergs</span><span
+                  class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>BML</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Boggi Milano</span><span
+                  class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Bogner</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Bootwood</span></a>
+              <a class="catlist__item" href="#"><span>Bork</span></a>
+              <a class="catlist__item" href="#"><span>Bosco Bambino</span></a>
+              <a class="catlist__item" href="#"><span>Bosco Donna</span></a>
+              <a class="catlist__item" href="#"><span>Bosco Fresh</span></a>
+              <a class="catlist__item" href="#"><span>Bosco Outlet</span></a>
+              <a class="catlist__item" href="#"><span>Bosco Uomo</span></a>
+              <a class="catlist__item" href="#"><span>Boss</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Brunello Cucinelli</span></a>
+              <a class="catlist__item" href="#"><span>Brusnika</span></a>
+              <a class="catlist__item" href="#"><span>Bugatti</span><span class="catlist__small">/Loyalty/</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">c</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Cacharel</span></a>
+              <a class="catlist__item" href="#"><span>Calista</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Campione</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Cavalli Class</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Cerruti 1881</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Cesare Casadei</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Charuel</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Coccinelle</span></a>
+              <a class="catlist__item" href="#"><span>Colette Adony</span></a>
+              <a class="catlist__item" href="#"><span>Cromia</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Cudgi Club</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">D</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Damat Tween</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Diesel</span><span class="catlist__small">/Loyalty/</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">E</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Ecco</span></a>
+              <a class="catlist__item" href="#"><span>Diesel</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Ekonika</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>El Tempo</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Electra</span></a>
+              <a class="catlist__item" href="#"><span>Elena Miro</span></a>
+              <a class="catlist__item" href="#"><span>Elisabetta Franchi</span></a>
+              <a class="catlist__item" href="#"><span>Emiliano Zapata</span></a>
+              <a class="catlist__item" href="#"><span>Emka</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Ermanno Scervino</span></a>
+              <a class="catlist__item" href="#"><span>Estelle Adony</span></a>
+              <a class="catlist__item" href="#"><span>Etro</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">F</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Fabiana Filippi</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Freywille</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Fashion Optika</span></a>
+              <a class="catlist__item" href="#"><span>French Kiss</span></a>
+              <a class="catlist__item" href="#"><span>Falke</span></a>
+              <a class="catlist__item" href="#"><span>Furla</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">G</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Geox</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Gipfel</span></a>
+              <a class="catlist__item" href="#"><span>Glenfield</span></a>
+              <a class="catlist__item" href="#"><span>Guess</span></a>
+              <a class="catlist__item" href="#"><span>Guess Accessorize</span></a>
+              <a class="catlist__item" href="#"><span>Gulliver</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">H</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Henderson</span></a>
+              <a class="catlist__item" href="#"><span>Hogl</span><span class="catlist__small">/Loyalty/</span></a>
+              <a class="catlist__item" href="#"><span>Hugo</span></a>
+            </div>
+          </div>
+          <div class="catlist__capsule">
+            <p class="catlist__big">I</p>
+            <div class="catlist__block">
+              <a class="catlist__item" href="#"><span>Incanto</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="catlist__order">
+          <a class="catlist__letter active" href="#">1</a>
+          <a class="catlist__letter" href="#">A</a>
+          <a class="catlist__letter" href="#">B</a>
+          <a class="catlist__letter" href="#">C</a>
+          <a class="catlist__letter" href="#">D</a>
+          <a class="catlist__letter" href="#">E</a>
+          <a class="catlist__letter" href="#">F</a>
+          <a class="catlist__letter" href="#">G</a>
+          <a class="catlist__letter" href="#">H</a>
+          <a class="catlist__letter" href="#">I</a>
+          <a class="catlist__letter" href="#">J</a>
+          <a class="catlist__letter" href="#">K</a>
+          <a class="catlist__letter" href="#">L</a>
+          <a class="catlist__letter" href="#">M</a>
+          <a class="catlist__letter" href="#">N</a>
+          <a class="catlist__letter" href="#">O</a>
+          <a class="catlist__letter" href="#">P</a>
+          <a class="catlist__letter" href="#">Q</a>
+          <a class="catlist__letter" href="#">R</a>
+          <a class="catlist__letter" href="#">S</a>
+          <a class="catlist__letter" href="#">T</a>
+          <a class="catlist__letter" href="#">U</a>
+          <a class="catlist__letter" href="#">V</a>
+          <a class="catlist__letter" href="#">W</a>
+          <a class="catlist__letter" href="#">X</a>
+          <a class="catlist__letter" href="#">Y</a>
+          <a class="catlist__letter" href="#">Z</a>
+          <a class="catlist__letter" href="#">АЯ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="footer__item">
+        <h3 class="footer__card">карта<br> лояльности</h3>
+        <div class="footer__align">
+          <a class="footer__more" href="#">
+            подробнее
+            <img src="img/icons/main-arrow-right.svg" width="40" height="40" alt="Перейти">
+          </a>
+        </div>
+      </div>
+      <div class="footer__item">
+        <div class="footer__socials">
+          <a class="footer__social" href="#" target="_blank">vk</a>
+          <a class="footer__social" href="#" target="_blank">tg</a>
+        </div>
+        <p class="footer__address">Дер. Покровское, ул. Центральная, д. 33, г.о. Истра, Моск. обл.</p>
+        <div class="footer__center">
+          <a class="footer__phone" href="tel:+74952807737">+7 495 280 77 37</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">ООО «новая рига», info@newriga-outlet.com</p>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Политика обработки ПД</a>
+        <a class="footer__link" href="#">документы</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/swiper.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
